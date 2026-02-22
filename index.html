@@ -4,62 +4,111 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Samin's Shopping website</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<style>
-    i {
-        font-size: 48px;
-    }
-
-    div.box {
-        padding: 40px;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
-        border-radius: 20px;
-        font-family: 'Courier New', Courier, monospace;
-        font-size: small;
-    }
-div.box span{
-            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-        font-size: 48px;
-        line-height: 50px;
-        font-weight: 600;
-  background: -webkit-linear-gradient(#dd0a0a, #4804b4);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-    .parent {
-        display: flex;
-        justify-content: space-around;
-    }
-</style>
-
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 <body>
-    <div class="parent">
-        <div class="box">
-            <i class="fa-solid fa-car" style="color:rgb(182, 179, 0);"></i>
-            <span>$4B+</span>
-            revenue generated
 
-        </div>
-        <div class="box">
-            <i class="fa-solid fa-building"  style="color:rgb(16, 77, 146);"></i>
-            <span>$100+</span>
-            monthly clients
 
+    <header>
+        <h1>SS Shop</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Shop</a>
+            <a href="#">Categories</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Simple. Modern. Shopping.</h2>
+        <p>Discover quality products at the best prices.</p>
+    </section>
+
+    <section class="products">
+        <h2>New Arrivals</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <img src="sneaker.png">
+                <h3>Minimal Sneakers</h3>
+                <div class="price">$49.99</div>
+                <div class="buttons">
+                    <button class="btn cart"><i class="fa-solid fa-cart-arrow-down"></i>Add to Cart</button>
+                    <button class="btn buy">Buy Now</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="watch.png">
+                <h3>Classic Watch</h3>
+                <div class="price">$89.99</div>
+                <div class="buttons">
+                    <button class="btn cart"><i class="fa-solid fa-cart-arrow-down"></i>Add to Cart</button>
+                    <button class="btn buy">Buy Now</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="backpack.png">
+                <h3>Leather Backpack</h3>
+                <div class="price">$69.99</div>
+                <div class="buttons">
+                    <button class="btn cart"><i class="fa-solid fa-cart-arrow-down"></i>Add to Cart</button>
+                    <button class="btn buy">Buy Now</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="headphones.png">
+                <h3>Wireless Headphones</h3>
+                <div class="price">$59.99</div>
+                <div class="buttons">
+                    <button class="btn cart"><i class="fa-solid fa-cart-arrow-down"></i>Add to Cart</button>
+                    <button class="btn buy">Buy Now</button>
+                </div>
+            </div>
+            <div class="card">
+                <img src="google_mini.png">
+                <h3>Wireless Headphones</h3>
+                <div class="price">$59.99</div>
+                <div class="buttons">
+                    <button class="btn cart"><i class="fa-solid fa-cart-arrow-down"></i>Add to Cart</button>
+                    <button class="btn buy">Buy Now</button>
+                </div>
+            </div>
+<br>
+</section>
+            <div class="image-container">
+                <img src="big_image.jpg" alt="BIG IMAGE">
+                <div class="overlay-text">
+                    No Limit to <span>Explore</span>
+                </div>
+            </div>
+     <div id="newsletter">
+        <div id="news" class="uni">
+            <h1> Subscribe to newsletter </h1>
+            <P> Get early updates on sales specials, discounts and more </P>
+            <form action="">
+                <input placeholder="Enter Your E-mail" type="text">
+                <button class="btn BUY"> Send </button>
+            </form>
         </div>
-        <div class="box"><i class="fa-regular fa-heart"  style="color:rgb(255, 0, 119);"></i>
-            <span>100k+</span>
-            Customer reviews
-        </div>
-        <div class="box"><i class="fa-brands fa-github" style="color:rgb(63, 63, 94)"></i>
-            <span>300+</span>
-            Projects completed
-        </div>
-    </div>
+     </div>
+     
+    <footer>
+        © 2026 Samin Sakur Inc. All rights reserved.
+        <br>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Cookie Policy</a>
+        <a href="#">Affiliated links</a>
+    </footer>
+
 </body>
 
 </html>
